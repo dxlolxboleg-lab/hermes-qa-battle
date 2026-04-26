@@ -69,6 +69,7 @@ export function ThemeToggle({ variant = 'pill' }: ThemeToggleProps) {
             key={mode.value}
             type="button"
             onClick={() => setTheme(mode.value)}
+            style={{ display: 'none' }}
             className={cn(
               'inline-flex size-7 items-center justify-center rounded-full transition-all duration-200',
               active

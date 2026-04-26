@@ -101,7 +101,7 @@ function ThemeToggleMini() {
         updateSettings({ theme: nextMode })
       }}
       className="shrink-0 rounded-lg p-1.5 transition-colors hover:opacity-80"
-      style={{ color: 'var(--theme-muted)' }}
+      style={{ color: 'var(--theme-muted)', display: 'none' }}
       aria-label={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
     >
       <HugeiconsIcon icon={isDark ? Sun02Icon : Moon02Icon} size={16} strokeWidth={1.5} />
